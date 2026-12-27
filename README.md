@@ -19,7 +19,7 @@
 | Project | Highlights | Links |
 | :--- | :--- | :--- |
 | **StoreForge** *(White-Label E-Commerce Platform)* | Hybrid SSR (**Astro 7**) + layered **Express 5 / TypeScript** API + **PostgreSQL 15 / Prisma 7**. Features Stripe manual capture with a 30-min free cancellation window, `SELECT ... FOR UPDATE` row locking, active webhook reconciliation, append-only LLC accounting ledger, 6-layer security (Cloudflare Zero Trust, UFW locked to CF CIDRs, strict CSP, non-root Docker), and `age`-encrypted R2 backups with 30-day Object Lock. | [Live Demo](https://storeforge.space) | [Architecture & ADRs](https://github.com/LuijoParada/storeforge-architecture) |
-| **Self-Hosted Split-Tunnel VPN & Proxy** *(Networking & Linux Security)* | Hardened personal VPS gateway built with **`sing-box`**, on-demand toggle control, and domain-based split tunneling (routes selected sites through the VPN while keeping direct traffic untouched) across desktop and mobile clients. | *(Case study coming soon)* |
+| **VPS Split Tunnel** *(Networking, Linux Automation & Multi-OS CI)* | Self-hosted **`sing-box`** (`VLESS + xtls-rprx-vision + Reality`) split-tunnel VPN & split-DNS setup bridging IPv4-only ISPs with dual-stack VPS hosts. Includes automated Ubuntu provisioning (**`cloud-init`** + **Bash** hardening, UFW, Fail2ban, BBR, `systemd`), a zero-dependency **C# Windows Forms** controller, Android config, and **multi-OS GitHub Actions CI** (`shellcheck`, `yamllint`, `jq`, secret-leak guard & Windows `.exe` build). | [Repository & Diagrams](https://github.com/LuijoParada/vps-split-tunnel) |
 
 ---
 
@@ -34,7 +34,7 @@
 
 - **Backend & Data:** TypeScript, Node.js, Express 5, PostgreSQL, Prisma, Supabase (relational + vector DBs), Stripe API, RESTful APIs
 - **Frontend:** Astro 7 (Hybrid SSR), Vanilla TypeScript/ES6+, HTML5, CSS3, Bilingual i18n
-- **DevOps, Security & Networking:** Linux VPS Administration & Hardening, Docker & Compose (non-root), Nginx, Cloudflare (WAF, Zero Trust, R2, Turnstile), GitHub Actions, UFW, Fail2ban, TCP/IP & Routing
+- **DevOps, Security & Networking:** Linux VPS Provisioning & Hardening (`cloud-init`, Bash, `systemd`, BBR), Docker & Compose (non-root), Nginx, Cloudflare (WAF, Zero Trust, R2, Turnstile), Multi-OS GitHub Actions CI/CD, UFW, Fail2ban, TCP/IP, Split-DNS & Routing (`sing-box`), PowerShell & C# (.NET) tooling
 - **Automation & AI Workflows:** n8n, LLM Agent Orchestration (OpenAI / Anthropic APIs), Odoo integrations
 
 ---
